@@ -4,3 +4,6 @@
 
 > java中的各种数据类型在内存中存储的方式
 * http://blog.csdn.net/aaa1117a8w5s6d/article/details/8251456
+
+> Integer的127与128
+* http://www.oschina.net/question/112684_76396
